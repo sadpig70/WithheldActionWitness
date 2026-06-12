@@ -1,0 +1,26 @@
+{
+  "case_id": "WA-001",
+  "withheld": true,
+  "action": "robot-os-release",
+  "obligation": {
+    "duty_exists": true,
+    "deadline_passed": false,
+    "evidence": ["release-duty-2026-06"]
+  },
+  "exposure": {
+    "level": "critical",
+    "quarantine_required": true,
+    "evidence": ["pqc-component-exposure", "field-incident-cluster"]
+  },
+  "rollback": {
+    "plan_exists": false,
+    "tested": false,
+    "evidence": ["rollback-gap-assessment"]
+  },
+  "authority": {
+    "hold_authorized": true,
+    "approval_missing": false,
+    "evidence": ["release-board-hold"]
+  }
+}
+

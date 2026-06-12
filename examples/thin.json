@@ -1,0 +1,26 @@
+{
+  "case_id": "WA-002",
+  "withheld": true,
+  "action": "manufacturing-firmware-release",
+  "obligation": {
+    "duty_exists": true,
+    "deadline_passed": false,
+    "evidence": ["supplier-duty-ticket"]
+  },
+  "exposure": {
+    "level": "high",
+    "quarantine_required": false,
+    "evidence": ["component-warning"]
+  },
+  "rollback": {
+    "plan_exists": true,
+    "tested": false,
+    "evidence": []
+  },
+  "authority": {
+    "hold_authorized": false,
+    "approval_missing": true,
+    "evidence": []
+  }
+}
+

@@ -1,0 +1,26 @@
+{
+  "case_id": "WA-003",
+  "withheld": true,
+  "action": "ai-deployment-release",
+  "obligation": {
+    "duty_exists": true,
+    "deadline_passed": true,
+    "evidence": []
+  },
+  "exposure": {
+    "level": "low",
+    "quarantine_required": false,
+    "evidence": []
+  },
+  "rollback": {
+    "plan_exists": true,
+    "tested": true,
+    "evidence": ["rollback-test-pass"]
+  },
+  "authority": {
+    "hold_authorized": false,
+    "approval_missing": true,
+    "evidence": []
+  }
+}
+
